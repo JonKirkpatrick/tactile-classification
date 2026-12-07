@@ -14,7 +14,9 @@ Ensure that these exact versions are installed in a virtual environment before r
 
 ## Setup
 
+Use Python 3.11 for this legacy environment. Create and install it from the repository root:
+
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+python3.11 -m venv data-unpickle/venv
+data-unpickle/venv/bin/python -m pip install -r data-unpickle/requirements.txt
+```
