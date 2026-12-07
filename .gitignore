@@ -27,3 +27,6 @@ ENV/
 Thumbs.db
 
 modeling/scripts/README.md
+
+# Resume mining output
+resume-bucket-mined.yaml
