@@ -12,7 +12,7 @@ __pycache__/
 *.so
 
 # Virtual environments
-venv/
+.venv/
 env/
 ENV/
 
@@ -26,7 +26,8 @@ ENV/
 .DS_Store
 Thumbs.db
 
+# Local Data and Notes
 modeling/scripts/README.md
-
-# Resume mining output
-resume-bucket-mined.yaml
+raw_data/
+data-unpickle/venv/
+CSV_Converted/
